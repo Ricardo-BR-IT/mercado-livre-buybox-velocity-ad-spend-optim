@@ -1,0 +1,28 @@
+{
+  "slug": "mercado-livre-buybox-velocity-ad-spend-optim",
+  "name": "Mercado Livre Buybox Velocity & Ad-Spend Optimizer",
+  "platform": "apify",
+  "niche": "Apify Store • E-commerce Intelligence",
+  "pitch_summary": "Automates the calculation of 'Buybox Win-Rate' versus 'Ad-Spend Efficiency' by correlating real-time competitive pricing data with internal SKU-level advertising costs. It identifies the exact price point where ad-spend ROI turns negative due to competitive undercutting.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_buybox_win_probability",
+    "sync_competitor_price_velocity",
+    "audit_ad_spend_efficiency_threshold"
+  ],
+  "sample_payload": {
+    "sku_id": "ML-BR-998234",
+    "target_margin_percentage": 18.5,
+    "max_ad_spend_per_click": 2.45,
+    "competitor_tracking_interval_minutes": 15,
+    "enable_auto_price_adjustment": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "mercado_livre_api_read",
+    "mercado_livre_api_write",
+    "apify_dataset_write",
+    "apify_key_value_store_read"
+  ],
+  "payment_url": "https://buy.stripe.com/7sY00l3ZT09I5C4dIv9N00b"
+}
